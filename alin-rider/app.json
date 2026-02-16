@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "ALiN Rider",
+    "slug": "alin-rider",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/login-logo.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "alin-rider",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/login-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#181511"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.alin.rider"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/login-logo.png",
+        "backgroundColor": "#181511"
+      },
+      "package": "com.alin.rider"
+    },
+    "web": {
+      "favicon": "./assets/login-logo.png"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
